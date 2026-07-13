@@ -1,13 +1,13 @@
-# Positioning System CC 🛰️
+# Positioning System CC
 
-Welcome to the ultimate **Private GPS and Positioning System** for ComputerCraft! This project provides a robust, state-of-the-art positioning infrastructure that outperforms the standard GPS setups. Whether you're coordinating a fleet of drones, launching rockets, or just need pinpoint accuracy for your secret base, this system has you covered.
+A high-precision positioning and localization infrastructure for ComputerCraft. This system utilizes custom triangulation algorithms and optimized data structures to provide highly accurate coordinate tracking with minimal latency. It is designed to act as a robust alternative to standard GPS frameworks, suitable for automated drone swarms, precise logistical routing, and advanced territorial mapping.
 
-## Features ✨
-* **Ultra-Cool Architecture:** Custom-built positioning logic that is highly optimized and lightning fast.
-* **Stealthy & Secure:** Designed with security in mind to keep your coordinates strictly on a need-to-know basis.
+## Technical Specifications
+* **Custom Triangulation:** Implements optimized positioning logic to minimize processing overhead.
+* **Low-Latency Telemetry:** Ensures real-time coordinate updates across the network.
 
-## Security & Setup 🔒
-Your base's location is your most valuable asset. This system is designed to be highly secure, but out-of-the-box it uses default ports. 
+## Security Advisories & Configuration
+By default, this system operates on standard broadcast ports. In multi-user or competitive environments, it is critical to secure your infrastructure.
 
-**IMPORTANT: To maintain maximum security, you MUST change the default modem communication ports in the Lua files to your own secret channels!** 
-If you leave them on the defaults, any rival faction could intercept your positioning data or spoof your network. Customize your ports, keep them secret, and enjoy an unhackable navigation system!
+**Configuration Requirement:** Users must reconfigure the modem channels in the initialization scripts to non-standard, secure ports. 
+Failure to do so exposes sensitive location data to interception by unauthorized parties and allows malicious actors to inject false telemetry into the network, potentially compromising automated systems that rely on this data.
